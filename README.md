@@ -1,16 +1,16 @@
-## Hi there 👋
+<!-- profile:generated -->
+# Hi, I'm HeddaJackson
 
-<!--
-**HeddaJackson/HeddaJackson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building small tools and services with HeddaJackson.
 
-Here are some ideas to get you started:
+### Currently working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Personal notes and small utilities.
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HeddaJackson&layout=compact&theme=merko" height="150" />
+
+<img src="https://streak-stats.demolab.com?user=HeddaJackson&theme=merko&hide_border=true" height="150" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HeddaJackson&theme=merko" />
+
+![Profile views](https://komarev.com/ghpvc/?username=HeddaJackson&color=3178C6)
